@@ -6,7 +6,7 @@ Os comentários como este não aparecem no GitHub, mas apague-os antes de entreg
 Dica: Ctrl+Shift+V no VS Code mostra como a página vai ficar.
 -->
 
-**Autor(a):** [seu nome] · **Turma:** 09 · **Módulo 1:** Análise de Dados com Python
+**Autor(a):** [Alice Caprario Medeiros] · **Turma:** 09 · **Módulo 1:** Análise de Dados com Python
 
 ## 1. O problema
 
